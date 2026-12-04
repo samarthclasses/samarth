@@ -1,0 +1,1 @@
+Put photo files in this folder. Then add each file to gallery-data.js.
