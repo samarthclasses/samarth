@@ -23,5 +23,6 @@ window.SAMARTH_GALLERY = [
   
   { type: "video", src: "assets/videos/teacher.mp4", title: "Classroom Teaching", description: "Watch a glimpse of a lesson" },
   { type: "video", src: "assets/videos/Amey Sawant Testimonial Updated 2.mp4", title: "Student Testimonial", description: "See students learn and participate"},
-  { type: "video", src: "assets/videos/brain-gym.mp4", poster: "assets/photos/events-01.jpg", title: "Student Testimonial", description: "Every student matters" }
+  { type: "video", src: "assets/videos/Joel Balli Testimonial (1).mp4", title: "Student Testimonial", description: "Every student matters" },
+  { type: "video", src: "assets/videos/Shivam Jadhav Testimonial (1).mp4", title: "Student Testimonial", description: "Every student matters" }
 ];
