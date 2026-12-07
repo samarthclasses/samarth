@@ -21,7 +21,7 @@ window.SAMARTH_GALLERY = [
 
 
   
-  { type: "video", src: "assets/videos/classroom-teaching.mp4", poster: "assets/photos/classroom-01.jpg", title: "Classroom Teaching", description: "Watch a glimpse of a lesson", icon: "▶" },
+  { type: "video", src: "assets/videos/teacher.mp4", poster: "assets/photos/classroom-01.jpg", title: "Classroom Teaching", description: "Watch a glimpse of a lesson", icon: "▶" },
   { type: "video", src: "assets/videos/student-activities.mp4", poster: "assets/photos/student-activities-01.jpg", title: "Student Activities", description: "See students learn and participate", icon: "▶" },
   { type: "video", src: "assets/videos/brain-gym.mp4", poster: "assets/photos/events-01.jpg", title: "Brain Gym Activities", description: "Activities that engage young minds", icon: "▶" }
 ];
