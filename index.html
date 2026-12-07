@@ -75,6 +75,25 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
 .achievement-tab.active{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 6px 18px #10264f22}
 .achievement-tab:focus-visible{outline:3px solid #ffbd4a;outline-offset:3px}
 .achievement-panel[hidden]{display:none}
+
+
+.achiever-photo {
+  height: 190px;
+  overflow: hidden;
+  background: #e7effb;
+}
+
+.achiever-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+
+
+  
 .achievement-grid,.testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .achiever-card,.testimonial-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px #10264f0d}
 .achiever-photo{height:190px;background:linear-gradient(135deg,#e7effb,#f8faff);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#607087;gap:5px}
@@ -155,28 +174,85 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
       <p>Celebrating the dedication, progress and hard work of our students.</p>
     </div>
 
-    <div class="achievement-tabs" role="tablist" aria-label="Student achievements">
-      <button class="achievement-tab active" type="button" role="tab" id="boardTab" aria-controls="boardPanel" aria-selected="true" data-achievement-tab="board">Board Results</button>
-      <button class="achievement-tab" type="button" role="tab" id="testimonialTab" aria-controls="testimonialPanel" aria-selected="false" data-achievement-tab="testimonials">Testimonials</button>
-    </div>
+  <div class="achievement-tabs" role="tablist" aria-label="Student achievements">
+  <button class="achievement-tab active"
+          type="button"
+          role="tab"
+          id="boardTab"
+          aria-controls="boardPanel"
+          aria-selected="true"
+          data-achievement-tab="board">
+    Board Results
+  </button>
 
-    <div class="achievement-panel" id="boardPanel" role="tabpanel" aria-labelledby="boardTab" data-achievement-panel="board">
-      <div class="achievement-grid">
-        <article class="achiever-card">
-          <div class="achiever-photo"><span>📘</span><small></small></div>
-          <div class="achiever-content"><span class="achievement-label">BOARD ACHIEVER</span><div class="achiever-score"><small>99%</small></div><h3>Sarthaki Vedpathak</h3><p>Class 12th</p></div>
-        </article>
-        <article class="achiever-card">
-          <div class="achiever-photo"><span>🎓</span><small></small></div>
-          <div class="achiever-content"><span class="achievement-label">BOARD ACHIEVER</span><div class="achiever-score"><small>95.08%</small></div><h3>Prajakta Patil</h3><p>Class 10th</p></div>
-        </article>
-        <article class="achiever-card">
-          <div class="achiever-photo"><span>🏆</span><small></small></div>
-          <div class="achiever-content"><span class="achievement-label">CET ACHIEVER</span><div class="achiever-score"><small>99%perc</small></div><h3>Ram Thorve</h3><p>MHT-CET</p></div>
-        </article>
+  <button class="achievement-tab"
+          type="button"
+          role="tab"
+          id="testimonialTab"
+          aria-controls="testimonialPanel"
+          aria-selected="false"
+          data-achievement-tab="testimonials">
+    Testimonials
+  </button>
+</div>
+
+<!-- BOARD RESULTS -->
+<div class="achievement-panel"
+     id="boardPanel"
+     role="tabpanel"
+     aria-labelledby="boardTab"
+     data-achievement-panel="board">
+
+  <div class="achievement-grid">
+
+    <article class="achiever-card">
+      <div class="achiever-photo">
+        <img src="images/results/student1.jpg"
+             alt="Sarthaki Vedpathak"
+             loading="lazy">
       </div>
-      <p class="achievement-note">Replace these sample cards with verified student names, actual scores, exam years and photographs before publishing.</p>
-    </div>
+      <div class="achiever-content">
+        <span class="achievement-label">BOARD ACHIEVER</span>
+        <div class="achiever-score"><small>99%</small></div>
+        <h3>Sarthaki Vedpathak</h3>
+        <p>Class 12th</p>
+      </div>
+    </article>
+
+    <article class="achiever-card">
+      <div class="achiever-photo">
+        <img src="images/results/student2.jpg"
+             alt="Prajakta Patil"
+             loading="lazy">
+      </div>
+      <div class="achiever-content">
+        <span class="achievement-label">BOARD ACHIEVER</span>
+        <div class="achiever-score"><small>95.08%</small></div>
+        <h3>Prajakta Patil</h3>
+        <p>Class 10th</p>
+      </div>
+    </article>
+
+    <article class="achiever-card">
+      <div class="achiever-photo">
+        <img src="images/results/student3.jpg"
+             alt="Ram Thorve"
+             loading="lazy">
+      </div>
+      <div class="achiever-content">
+        <span class="achievement-label">CET ACHIEVER</span>
+        <div class="achiever-score"><small>99%perc</small></div>
+        <h3>Ram Thorve</h3>
+        <p>MHT-CET</p>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="achievement-note">
+    Replace these sample cards with verified student names, actual scores, exam years and photographs before publishing.
+  </p>
+</div>
 
     <div class="achievement-panel" id="testimonialPanel" role="tabpanel" aria-labelledby="testimonialTab" data-achievement-panel="testimonials" hidden>
       <div class="testimonial-grid">
