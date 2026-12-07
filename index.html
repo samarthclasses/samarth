@@ -8,6 +8,17 @@
 <title>SAMARTH CLASSES | Admissions Open 2027–28</title>
 <style>
 :root{--navy:#10264f;--blue:#2457a7;--gold:#ffbd4a;--ink:#17243a;--muted:#607087;--pale:#f3f7fd;--line:#e1e8f2;--green:#159b58}
+
+.site-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+
+  
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
 header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
@@ -67,6 +78,16 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
 @media(max-width:560px){.media-grid{grid-template-columns:1fr}.media-modal{padding:14px}.media-modal-close{top:-44px}}
 
 
+  @media(max-width:560px) {
+  .site-logo {
+    width: 43px;
+    height: 43px;
+  }
+}
+
+  
+
+
 /* Student achievements: board results + testimonials */
 .achievements-section{background:#fff}
 .achievement-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:-10px 0 30px}
@@ -118,7 +139,19 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="#home"><span class="logo">S</span><span>SAMARTH CLASSES<small>LEARN • PRACTICE • EXCEL</small></span></a>
+  <!-- <a class="brand" href="#home"><span class="logo">S</span><span>SAMARTH CLASSES<small>LEARN • PRACTICE • EXCEL</small></span></a> -->
+  <a class="brand" href="#home">
+  <img src="images/samarth-logo.png"
+       alt="SAMARTH CLASSES Logo"
+       class="site-logo">
+
+  <span>
+    SAMARTH CLASSES
+    <small>LEARN • PRACTICE • EXCEL</small>
+  </span>
+</a>
+
+  
   <nav><a href="#courses">Courses</a><a href="#why-us">Why Samarth</a><a href="#inside-samarth">Inside Samarth</a><a href="#results">Results</a><a href="#contact">Contact</a></nav>
   <a class="btn blue" href="#admission">Enquire Now</a>
 </div></header>
