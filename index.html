@@ -66,6 +66,35 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
 @media(max-width:850px){.media-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.media-grid{grid-template-columns:1fr}.media-modal{padding:14px}.media-modal-close{top:-44px}}
 
+
+/* Student achievements: board results + testimonials */
+.achievements-section{background:#fff}
+.achievement-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:-10px 0 30px}
+.achievement-tab{border:1px solid var(--line);background:#fff;color:var(--navy);padding:11px 22px;border-radius:30px;font:inherit;font-weight:800;cursor:pointer;transition:.2s}
+.achievement-tab:hover{border-color:var(--blue);transform:translateY(-1px)}
+.achievement-tab.active{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 6px 18px #10264f22}
+.achievement-tab:focus-visible{outline:3px solid #ffbd4a;outline-offset:3px}
+.achievement-panel[hidden]{display:none}
+.achievement-grid,.testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.achiever-card,.testimonial-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px #10264f0d}
+.achiever-photo{height:190px;background:linear-gradient(135deg,#e7effb,#f8faff);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#607087;gap:5px}
+.achiever-photo span{font-size:42px}.achiever-photo small{font-size:10px;font-weight:900;letter-spacing:1.5px}
+.achiever-content{padding:21px;text-align:center}
+.achievement-label{display:inline-block;color:var(--blue);background:#edf3ff;padding:5px 10px;border-radius:30px;font-size:10px;font-weight:900;letter-spacing:1px}
+.achiever-score{font-size:43px;line-height:1.15;font-weight:900;color:var(--navy);margin:10px 0 5px}
+.achiever-score small{font-size:19px;color:var(--blue);margin-left:2px}
+.achiever-content h3{font-size:19px;color:var(--navy);margin:5px 0 2px}
+.achiever-content p{font-size:13px;color:var(--muted);margin:0}
+.testimonial-card{padding:24px;display:flex;flex-direction:column;min-height:255px}
+.testimonial-stars{color:#e6a126;letter-spacing:3px;font-size:17px;margin-bottom:13px}
+.testimonial-card blockquote{margin:0;color:#43536a;font-size:15px;line-height:1.7;flex:1}
+.testimonial-person{display:flex;align-items:center;gap:11px;border-top:1px solid var(--line);padding-top:16px;margin-top:20px}
+.testimonial-avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#eaf1ff;color:var(--navy);font-weight:900}
+.testimonial-person b,.testimonial-person small{display:block}.testimonial-person b{color:var(--navy);font-size:14px}.testimonial-person small{color:var(--muted);font-size:12px;margin-top:2px}
+.achievement-note{text-align:center;color:var(--muted);font-size:12px;margin:22px auto 0;max-width:760px}
+@media(max-width:850px){.achievement-grid,.testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.achievement-grid,.testimonial-grid{grid-template-columns:1fr}.achiever-photo{height:175px}.achievement-tab{padding:10px 17px;font-size:14px}}
+
 </style>
 </head>
 <body>
@@ -118,14 +147,47 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
   </div>
 </div></section>
 
-<section id="results"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Student achievements</div><h2>Every achievement begins with effort</h2><p>We look forward to celebrating our students’ hard work. Add verified results, ranks and testimonials here.</p></div>
-  <div class="results">
-    <div class="result"><b>Board Results</b><span>Add approved student names and marks</span></div>
-    <div class="result"><b>MHT-CET Achievements</b><span>Add verified percentiles and exam year</span></div>
-    <div class="result"><b>Student Stories</b><span>Add genuine student or parent testimonials</span></div>
+<section id="results" class="achievements-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Student achievements</div>
+      <h2>Every achievement begins with effort</h2>
+      <p>Celebrating the dedication, progress and hard work of our students.</p>
+    </div>
+
+    <div class="achievement-tabs" role="tablist" aria-label="Student achievements">
+      <button class="achievement-tab active" type="button" role="tab" id="boardTab" aria-controls="boardPanel" aria-selected="true" data-achievement-tab="board">Board Results</button>
+      <button class="achievement-tab" type="button" role="tab" id="testimonialTab" aria-controls="testimonialPanel" aria-selected="false" data-achievement-tab="testimonials">Testimonials</button>
+    </div>
+
+    <div class="achievement-panel" id="boardPanel" role="tabpanel" aria-labelledby="boardTab" data-achievement-panel="board">
+      <div class="achievement-grid">
+        <article class="achiever-card">
+          <div class="achiever-photo"><span>📘</span><small>STUDENT PHOTO</small></div>
+          <div class="achiever-content"><span class="achievement-label">BOARD ACHIEVER</span><div class="achiever-score">00<small>%</small></div><h3>Student Name</h3><p>Class 10th · Academic Year 20XX–XX</p></div>
+        </article>
+        <article class="achiever-card">
+          <div class="achiever-photo"><span>🎓</span><small>STUDENT PHOTO</small></div>
+          <div class="achiever-content"><span class="achievement-label">BOARD ACHIEVER</span><div class="achiever-score">00<small>%</small></div><h3>Student Name</h3><p>Class 12th · Academic Year 20XX–XX</p></div>
+        </article>
+        <article class="achiever-card">
+          <div class="achiever-photo"><span>🏆</span><small>STUDENT PHOTO</small></div>
+          <div class="achiever-content"><span class="achievement-label">CET ACHIEVER</span><div class="achiever-score">00<small>%ile</small></div><h3>Student Name</h3><p>MHT-CET · Exam Year 20XX</p></div>
+        </article>
+      </div>
+      <p class="achievement-note">Replace these sample cards with verified student names, actual scores, exam years and photographs before publishing.</p>
+    </div>
+
+    <div class="achievement-panel" id="testimonialPanel" role="tabpanel" aria-labelledby="testimonialTab" data-achievement-panel="testimonials" hidden>
+      <div class="testimonial-grid">
+        <article class="testimonial-card"><div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Add an authentic comment about the student’s learning experience, teaching support or progress at SAMARTH CLASSES.”</blockquote><div class="testimonial-person"><span class="testimonial-avatar">P</span><div><b>Parent Name</b><small>Parent of a student · Class 10th</small></div></div></article>
+        <article class="testimonial-card"><div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Add a genuine student testimonial describing their experience with classes, practice and doubt-solving.”</blockquote><div class="testimonial-person"><span class="testimonial-avatar">S</span><div><b>Student Name</b><small>Student · Class 12th</small></div></div></article>
+        <article class="testimonial-card"><div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Add a real parent or student review here after receiving permission to publish it.”</blockquote><div class="testimonial-person"><span class="testimonial-avatar">P</span><div><b>Parent Name</b><small>Parent of a student · MHT-CET</small></div></div></article>
+      </div>
+      <p class="achievement-note">Use only genuine testimonials and publish them with the student's or parent's permission.</p>
+    </div>
   </div>
-</div></section>
+</section>
 
 <section class="soft" id="inside-samarth">
   <div class="wrap">
@@ -142,7 +204,7 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
     </div>
 
     <div class="media-grid" id="insideGallery" aria-live="polite"></div>
-     <p class="gallery-note">To add or remove gallery items, put the media files in the assets folders and edit only gallery-data.js. No changes to index.html are needed.</p> 
+  <!-- Gallery items are maintained in gallery-data.js. -->
   </div>
 </section>
 
@@ -167,7 +229,7 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
     <h3>Admission enquiry</h3><p class="hint">Share your details. WhatsApp will open with your enquiry message ready to send.</p>
     <div class="field"><label for="name">Student / Parent name</label><input id="name" required placeholder="Enter your name"></div>
     <div class="field"><label for="mobile">Mobile number</label><input id="mobile" required inputmode="tel" pattern="[0-9 +()-]{10,16}" placeholder="Enter mobile number"></div>
-    <div class="field"><label for="class">Class / Course</label><select id="class" required><option value="">Select class or course</option><option>8th</option><option>9th</option><option>10th</option><option>11th Science - PCM</option><option>11th Science - PCB</option><option>11th Science - PCMB</option><option>12th Science - PCM</option><option>12th Science - PCB</option><option>12th Science - PCMB</option><option>MHT-CET</option><option>Abacus / Vedic Mathematics</option><option>Spoken English / Language Course</option></select></div>
+    <div class="field"><label for="class">Class / Course</label><select id="class" required><option value="">Select class or course</option><option>8th</option><option>9th</option><option>10th</option><option>11th Science - PCM</option><option>11th Science - PCB</option><option>11th Science - PCMB</option><option>12th Science - PCM</option><option>12th Science - PCB</option><option>12th Science - PCMB</option><option>MHT-CET</option></select></div>
     <div class="field"><label for="note">Your question (optional)</label><textarea id="note" placeholder="Ask about fees, timings, subjects or batches"></textarea></div>
     <button class="btn blue" type="submit">Send enquiry on WhatsApp →</button>
     <p class="hint">Privacy note: this page does not save form entries. Your details are shared only when you send the WhatsApp message.</p>
@@ -179,6 +241,26 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
 <script src="gallery-data.js"></script>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
+
+
+// Student achievements tabs: Board Results / Testimonials.
+(function(){
+  const tabs = document.querySelectorAll('[data-achievement-tab]');
+  const panels = document.querySelectorAll('[data-achievement-panel]');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const selected = tab.dataset.achievementTab;
+      tabs.forEach(item => {
+        const active = item === tab;
+        item.classList.toggle('active', active);
+        item.setAttribute('aria-selected', String(active));
+        item.tabIndex = active ? 0 : -1;
+      });
+      panels.forEach(panel => { panel.hidden = panel.dataset.achievementPanel !== selected; });
+    });
+  });
+})();
+
 
 // Inside SAMARTH gallery: items are maintained separately in gallery-data.js.
 (function(){
