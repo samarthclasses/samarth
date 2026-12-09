@@ -6,7 +6,7 @@
   After adding a file, add its entry below. Do not put a leading slash in src.
 */
 window.SAMARTH_GALLERY = [
-  { type: "photo", src: "assets/photos/samarth1.jpg", title: "Classroom & Teaching", description: "Focused learning every day", alt: "SAMARTH CLASSES classroom teaching", icon: "🏫" },
+  { type: "photo", src: "assets/photos/classroom_teaching.png", title: "Classroom & Teaching", description: "Focused learning every day", alt: "SAMARTH CLASSES classroom teaching", icon: "🏫" },
   { type: "photo", src: "assets/photos/personal_attention.jpeg", title: "Personal Attention", description: "Every doubt matters", alt: "Teacher guiding a student at SAMARTH CLASSES", icon: "👩‍🏫" },
   { type: "photo", src: "assets/photos/samarth3.jpg", title: "Student Activities", description: "Learning beyond textbooks", alt: "Student activities at SAMARTH CLASSES", icon: "🧠" },
   { type: "photo", src: "assets/photos/samarth4.jpg", title: "Events & Celebrations", description: "Creating lasting memories", alt: "SAMARTH CLASSES events and celebrations", icon: "🎉" },
