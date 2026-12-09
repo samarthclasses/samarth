@@ -201,6 +201,283 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
   object-position: center center !important;
 }
 
+
+
+
+  /* =================================
+   SAMARTH OFFER & ACHIEVERS SLIDER
+================================= */
+
+.samarth-main-slider {
+  background: #f3f6fc;
+  padding: 25px 20px;
+}
+
+.samarth-slider {
+  max-width: 1050px;
+  min-height: 330px;
+  margin: auto;
+  position: relative;
+}
+
+.samarth-slide {
+  display: none;
+  width: 100%;
+  min-height: 330px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.samarth-slide.active {
+  display: flex;
+  animation: samarthFade 0.6s ease;
+}
+
+@keyframes samarthFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* OFFER SLIDE */
+
+.offer-slide {
+  background: linear-gradient(120deg, #10264f, #2457a7);
+  color: white;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.offer-content {
+  width: 100%;
+}
+
+.offer-tag {
+  display: inline-block;
+  background: #ffbd4a;
+  color: #10264f;
+  padding: 7px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.offer-content h2 {
+  font-size: 28px;
+  margin: 15px 0 5px;
+  color: white;
+}
+
+.offer-content h1 {
+  font-size: 38px;
+  color: #ffbd4a;
+  margin: 5px 0 12px;
+}
+
+.offer-content p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.offer-discount {
+  display: inline-block;
+  background: #ffffff;
+  color: #10264f;
+  padding: 12px 30px;
+  margin: 12px 0;
+  border-radius: 8px;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.offer-courses {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.offer-btn {
+  display: inline-block;
+  background: #ffbd4a;
+  color: #10264f;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 7px;
+  font-weight: 800;
+  margin: 12px 0;
+}
+
+.offer-content small {
+  display: block;
+  color: #dce7fa;
+  margin-top: 8px;
+}
+
+
+/* STUDENT SLIDES */
+
+.student-slide {
+  background: #ffffff;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+  padding: 20px 35px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.student-photo {
+  width: 240px;
+  height: 290px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e7effb;
+}
+
+.student-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.student-details {
+  flex: 1;
+  text-align: left;
+}
+
+.student-label {
+  display: inline-block;
+  color: #2457a7;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.student-details h2 {
+  color: #10264f;
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.student-details h1 {
+  color: #2457a7;
+  font-size: 48px;
+  margin: 5px 0;
+}
+
+.student-details p {
+  color: #555;
+  font-size: 17px;
+}
+
+.student-brand {
+  display: inline-block;
+  background: #ffbd4a;
+  color: #10264f;
+  padding: 9px 15px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+
+/* SLIDER DOTS */
+
+.samarth-slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.samarth-slider-dot {
+  width: 10px;
+  height: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #b8c5da;
+  cursor: pointer;
+  padding: 0;
+}
+
+.samarth-slider-dot.active {
+  width: 25px;
+  background: #2457a7;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+  .samarth-main-slider {
+    padding: 15px 12px;
+  }
+
+  .samarth-slider {
+    min-height: 440px;
+  }
+
+  .samarth-slide {
+    min-height: 440px;
+  }
+
+  .student-slide {
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+  }
+
+  .student-photo {
+    width: 180px;
+    height: 220px;
+  }
+
+  .student-details {
+    text-align: center;
+  }
+
+  .student-details h2 {
+    font-size: 21px;
+  }
+
+  .student-details h1 {
+    font-size: 36px;
+  }
+
+  .student-details p {
+    font-size: 15px;
+  }
+
+  .offer-content h2 {
+    font-size: 23px;
+  }
+
+  .offer-content h1 {
+    font-size: 29px;
+  }
+
+  .offer-content p {
+    font-size: 14px;
+  }
+
+  .offer-discount {
+    font-size: 19px;
+  }
+
+}
+
 </style>
 </head>
 <body>
@@ -222,6 +499,127 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
   <a class="btn blue" href="#admission">Enquire Now</a>
 </div></header>
 <main>
+
+<!-- SAMARTH CLASSES OFFER & ACHIEVERS SLIDER -->
+
+<section class="samarth-main-slider">
+
+  <div class="samarth-slider">
+
+    <!-- SLIDE 1: CHRISTMAS & NEW YEAR OFFER -->
+    <div class="samarth-slide offer-slide active">
+
+      <div class="offer-content">
+        <span class="offer-tag">SPECIAL ADMISSION OFFER</span>
+
+        <h2>Christmas & New Year</h2>
+        <h1>ADMISSION OFFER!</h1>
+
+        <p>Celebrate the New Year with a new beginning!</p>
+
+        <div class="offer-discount">
+          SPECIAL DISCOUNT
+        </div>
+
+        <p class="offer-courses">
+          Std. 8th to 12th Science | MHT-CET
+        </p>
+
+        <a href="https://wa.me/YOURNUMBER?text=Hello%2C%20please%20share%20your%20course%20details."
+           target="_blank"
+           class="offer-btn">
+          ENQUIRE NOW
+        </a>
+
+        <small>Limited Period Offer • SAMARTH CLASSES</small>
+      </div>
+
+    </div>
+
+
+    <!-- SLIDE 2: STUDENT 1 -->
+    <div class="samarth-slide student-slide">
+
+      <div class="student-photo">
+        <img src="images/results/student1.jpg" alt="Student 1">
+      </div>
+
+      <div class="student-details">
+        <span class="student-label">BOARD ACHIEVER</span>
+        <h2>Student Name 1</h2>
+        <h1>99%</h1>
+        <p>Class 12th Science</p>
+        <span class="student-brand">SAMARTH CLASSES</span>
+      </div>
+
+    </div>
+
+
+    <!-- SLIDE 3: STUDENT 2 -->
+    <div class="samarth-slide student-slide">
+
+      <div class="student-photo">
+        <img src="images/results/student2.jpg" alt="Student 2">
+      </div>
+
+      <div class="student-details">
+        <span class="student-label">BOARD ACHIEVER</span>
+        <h2>Student Name 2</h2>
+        <h1>95.08%</h1>
+        <p>Class 10th</p>
+        <span class="student-brand">SAMARTH CLASSES</span>
+      </div>
+
+    </div>
+
+
+    <!-- SLIDE 4: STUDENT 3 -->
+    <div class="samarth-slide student-slide">
+
+      <div class="student-photo">
+        <img src="images/results/student3.jpg" alt="Student 3">
+      </div>
+
+      <div class="student-details">
+        <span class="student-label">CET ACHIEVER</span>
+        <h2>Student Name 3</h2>
+        <h1>99%</h1>
+        <p>MHT-CET</p>
+        <span class="student-brand">SAMARTH CLASSES</span>
+      </div>
+
+    </div>
+
+
+    <!-- SLIDE 5: STUDENT 4 -->
+    <div class="samarth-slide student-slide">
+
+      <div class="student-photo">
+        <img src="images/results/student4.jpg" alt="Student 4">
+      </div>
+
+      <div class="student-details">
+        <span class="student-label">BOARD ACHIEVER</span>
+        <h2>Student Name 4</h2>
+        <h1>96%</h1>
+        <p>Class 12th Science</p>
+        <span class="student-brand">SAMARTH CLASSES</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="samarth-slider-dots"></div>
+
+</section>
+
+
+
+
+
+
+  
 <section class="hero" id="home"><div class="wrap hero-grid">
   <div>
     <div class="eyebrow">Admissions open • Academic year 2027–28</div>
@@ -646,4 +1044,66 @@ document.getElementById('admission').addEventListener('submit', function(e){
   window.open('https://wa.me/918668410379?text='+encodeURIComponent(msg),'_blank','noopener');
 });
 </script>
+
+
+
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const slides = document.querySelectorAll(".samarth-slide");
+  const dotsContainer = document.querySelector(".samarth-slider-dots");
+
+  if (!slides.length || !dotsContainer) return;
+
+  let currentSlide = 0;
+  let sliderTimer;
+
+  slides.forEach((slide, index) => {
+    const dot = document.createElement("button");
+
+    dot.className = "samarth-slider-dot";
+    dot.setAttribute("aria-label", "Show slide " + (index + 1));
+
+    dot.addEventListener("click", function () {
+      showSlide(index);
+      startSlider();
+    });
+
+    dotsContainer.appendChild(dot);
+  });
+
+  const dots = dotsContainer.querySelectorAll(".samarth-slider-dot");
+
+  function showSlide(index) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    dots.forEach(dot => dot.classList.remove("active"));
+
+    currentSlide = index;
+
+    slides[currentSlide].classList.add("active");
+    dots[currentSlide].classList.add("active");
+  }
+
+  function nextSlide() {
+    showSlide((currentSlide + 1) % slides.length);
+    startSlider();
+  }
+
+  function startSlider() {
+    clearTimeout(sliderTimer);
+
+    const delay = currentSlide === 0 ? 3000 : 3500;
+
+    sliderTimer = setTimeout(nextSlide, delay);
+  }
+
+  showSlide(0);
+  startSlider();
+
+});
+</script>
+
+
+
+  
 </body></html>
