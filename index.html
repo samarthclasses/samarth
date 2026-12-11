@@ -931,7 +931,7 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
       </div>
 
       <div class="student-details">
-        <span class="student-label">CET ACHIEVER</span>
+        <span class="student-label">BOARD ACHIEVER</span>
         <h2>Aditi Jagadale 3</h2>
         <h1>92.40%</h1>
         <p>Class 10th Science</p>
@@ -1247,6 +1247,14 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
     <h3>Admission enquiry</h3><p class="hint">Share your details. WhatsApp will open with your enquiry message ready to send.</p>
     <div class="field"><label for="name">Student / Parent name</label><input id="name" required placeholder="Enter your name"></div>
     <div class="field"><label for="mobile">Mobile number</label><input id="mobile" required inputmode="tel" pattern="[0-9 +()-]{10,16}" placeholder="Enter mobile number"></div>
+    <div class="field">
+    <label for="address">Full Address</label>
+    <textarea
+        id="address"
+        required
+        placeholder="Enter your full address">
+    </textarea>
+</div>
     <div class="field"><label for="class">Class / Course</label><select id="class" required><option value="">Select class or course</option><option>8th</option><option>9th</option><option>10th</option><option>11th Science - PCM</option><option>11th Science - PCB</option><option>11th Science - PCMB</option><option>12th Science - PCM</option><option>12th Science - PCB</option><option>12th Science - PCMB</option><option>MHT-CET</option></select></div>
     <div class="field"><label for="note">Your question (optional)</label><textarea id="note" placeholder="Ask about fees, timings, subjects or batches"></textarea></div>
     <button class="btn blue" type="submit">Send enquiry on WhatsApp →</button>
@@ -1388,9 +1396,17 @@ document.getElementById('admission').addEventListener('submit', function(e){
   e.preventDefault();
   const name=document.getElementById('name').value.trim();
   const mobile=document.getElementById('mobile').value.trim();
+  const address = document.getElementById('address').value.trim();
   const course=document.getElementById('class').value;
   const note=document.getElementById('note').value.trim();
-  const msg=`Admission enquiry - SAMARTH CLASSES\nName: ${name}\nMobile: ${mobile}\nClass/Course: ${course}\nQuestion: ${note}`;
+  // const msg=`Admission enquiry - SAMARTH CLASSES\nName: ${name}\nMobile: ${mobile}\nClass/Course: ${course}\nQuestion: ${note}`;
+
+  const msg=`Admission enquiry - SAMARTH CLASSES
+Name: ${name}
+Mobile: ${mobile}
+Address: ${address}
+Class/Course: ${course}
+Question: ${note}`;
   window.open('https://wa.me/918668410379?text='+encodeURIComponent(msg),'_blank','noopener');
 });
 </script>
