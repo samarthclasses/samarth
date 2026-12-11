@@ -673,8 +673,8 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
         object-fit: contain;
     } */
 
-  /* DESKTOP SLIDER CORRECTION */
-@media (min-width: 769px) {
+  /* /* DESKTOP SLIDER CORRECTION */
+/* @media (min-width: 769px) {
 
     .samarth-main-slider {
         width: 100%;
@@ -722,7 +722,104 @@ footer{background:#09172f;color:#cbd5e1;padding:25px 0;font-size:13px}.foot{disp
         height: 100%;
         object-fit: contain;
     }
+} */ 
+
+
+
+
+  /* DESKTOP SLIDER CORRECTION */
+@media (min-width: 769px) {
+
+    .samarth-main-slider {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .samarth-slider {
+        position: relative;
+        width: 100%;
+        max-width: 1050px;
+        height: 420px;
+        aspect-ratio: auto;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    .samarth-slider > .samarth-slide {
+        display: none !important;
+        position: absolute !important;
+        top: 0;
+        left: 0;
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    .samarth-slider > .samarth-slide.active {
+        display: flex !important;
+        z-index: 2;
+    }
+
+    /* Centre complete student content */
+    .samarth-slider > .student-slide.active {
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 45px !important;
+        padding: 20px !important;
+    }
+
+    .samarth-slider > .student-slide.active .student-photo {
+        flex: 0 0 240px !important;
+        width: 240px !important;
+        height: 290px !important;
+    }
+
+    .samarth-slider > .student-slide.active .student-details {
+        flex: 0 0 420px !important;
+        width: 420px !important;
+        text-align: left !important;
+    }
+
+    .samarth-slider > .offer-image-slide.active img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
 }
+
+/* MOBILE SLIDER */
+@media (max-width: 768px) {
+
+    .samarth-slider {
+        aspect-ratio: auto;
+        height: 440px;
+    }
+
+    .samarth-slider > .student-slide.active {
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 12px !important;
+        padding: 18px !important;
+    }
+
+    .samarth-slider > .student-slide.active .student-photo {
+        width: 180px;
+        height: 220px;
+        flex: 0 0 auto;
+    }
+
+    .samarth-slider > .student-slide.active .student-details {
+        width: 100% !important;
+        flex: 0 0 auto !important;
+        text-align: center !important;
+    }
+}
+</style>
 
   
 }
